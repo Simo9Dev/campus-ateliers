@@ -1,0 +1,10 @@
+.art{
+    display: flex;
+   justify-content: space-between;
+}
+@media (max-width: 640px) {
+    .art{
+        flex-direction: column;
+    }
+    
+}
