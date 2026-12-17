@@ -1,6 +1,10 @@
 .art{
     display: flex;
    justify-content: space-between;
+   
+}
+article{
+    padding: 20px ;
 }
 @media (max-width: 640px) {
     .art{
